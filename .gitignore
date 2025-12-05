@@ -1,0 +1,34 @@
+# Django
+*.log
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+static/
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Else
+.redis.conf
+.redis-data
+.static
+redis.conf/
+redis-data/
+static/
